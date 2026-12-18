@@ -11,3 +11,5 @@
 [submodule "util/util/fzf-git.sh"]
 	path = util/util/fzf-git.sh
 	url = https://github.com/junegunn/fzf-git.sh.git
+[submodule "nvim/.config/nvim/"]
+	branch = nvim-0.11-glove80
