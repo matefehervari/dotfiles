@@ -9,7 +9,7 @@ Each step is shown as a diff and confirmed before it's applied.
 ## Phase 1: Repo hygiene
 - [x] 1.1 Fix `.gitmodules`: drop the bogus `nvim/.config/nvim/` entry, set the real branch, strip the trailing space on the fzf URL
 - [x] 1.2 Drop the fzf submodule (install fzf ≥0.48 as a binary instead); delete `fzf/.fzf.bash`
-- [ ] 1.3 Delete clutter: `rofi/config.rasi.bk`, `Scripts/testscript.sh`
+- [x] 1.3 Delete clutter: `rofi/config.rasi.bk`, `Scripts/testscript.sh`
 - [ ] 1.4 Track the global git ignore (`git/.config/git/ignore`)
 
 ## Phase 2: Restructure for multiple machines
@@ -46,6 +46,7 @@ Each step is shown as a diff and confirmed before it's applied.
 
 ## Phase 7: Scripts / X11 configs
 - [ ] 7.1 Replace hardcoded `/home/mate` in Scripts, polybar, i3, screenlayout, xborder
+- [ ] 7.2 rofi: `config.rasi` imports `launchers/type-4/style-5.rasi` (adi1090x themes, not in the repo). Decide: vendor it, install it via bootstrap (x11 profile), or keep it machine-local
 
 ## Phase 8: Deploy on this machine
 - [ ] 8.1 Back up the stock `~/.bashrc`, `~/.profile`, `~/.gitconfig`; run bootstrap (common + wsl)
