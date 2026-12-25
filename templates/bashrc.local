@@ -1,0 +1,6 @@
+# ~/.bashrc.local: machine-specific shell config, not tracked by the dotfiles repo.
+# Sourced near the end of ~/.bashrc, so anything here overrides the shared config.
+#
+# Examples:
+#   export PATH="$HOME/work/tools/bin:$PATH"
+#   export SOME_TOKEN_FILE="$HOME/.secrets/token"

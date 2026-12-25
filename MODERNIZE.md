@@ -15,8 +15,9 @@ Each step is shown as a diff and confirmed before it's applied.
 ## Phase 2: Restructure for multiple machines
 - [x] 2.1 Hook for local overrides: shared `.bashrc` sources `~/.bashrc.local`, and `.gitconfig` uses `[include] ~/.gitconfig.local`
 - [x] 2.2 Profiles: common = bash git inputrc nvim tmux gitui util bin; x11 = alacritty dunst fusuma i3 picom polybar rofi screenlayout ideavimrc Scripts xborder; never stowed = jetbrains, .claude. WSL is detected at runtime, so there is no wsl package
-- [ ] 2.3 `bootstrap.sh`: install packages, init submodules, stow the right profile, back up any clashing files
+- [x] 2.3 `bootstrap.sh`: install packages, init submodules, stow the right profile, back up any clashing files
 - [ ] 2.4 Package manifest (apt list + binaries for eza, fd, bat, delta, fzf, nvim, trash-cli, gh, uv)
+- [ ] 2.5 `mac` profile: which packages to stow on the work Mac, Mac-only configs, a Brewfile in 2.4; the bashrc must cope with BSD tools (no `ls --color`/`dircolors`)
 
 ## Phase 3: bashrc rewrite
 - [ ] 3.1 `path_add` helper (dedupes, skips missing dirs); replace the PATHS array; `$HOME` instead of `/home/mate`
@@ -54,3 +55,4 @@ Each step is shown as a diff and confirmed before it's applied.
 
 ## Phase 9: nvim (later)
 - [ ] 9.1 Reconcile the nvim submodule: local checkout `91c5970` + dirty edits vs the recorded `4c87a1e` (`nvim-0.11-glove80`); review the config for nvim 0.12
+- [ ] 9.2 The nvim config has its own nested submodules (`java-debug`, `vscode-java-test` from Microsoft); decide whether to keep them or let a plugin manager / mason install them

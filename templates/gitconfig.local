@@ -1,0 +1,15 @@
+# ~/.gitconfig.local: machine-specific git config, not tracked by the dotfiles repo.
+# Included at the end of ~/.gitconfig, so anything here wins.
+#
+# Credential helper: uncomment the one this machine uses.
+#
+# GitHub CLI (run `gh auth login` first):
+#[credential "https://github.com"]
+#	helper =
+#	helper = !gh auth git-credential
+#
+# Git Credential Manager (Azure DevOps etc.):
+#[credential]
+#	helper = /usr/local/bin/git-credential-manager
+#[credential "https://dev.azure.com"]
+#	useHttpPath = true
