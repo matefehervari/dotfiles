@@ -24,7 +24,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 2.8 `.chezmoiexternal.toml`: nvim and fzf-git.sh as external git repos (drop both submodules; keep the dirty nvim edits)
 - [x] 2.9 Packages: mise config (`fzf eza fd bat delta ripgrep uv gh`) + a `run_onchange` script that runs `mise install`; README lists system packages
 - [x] 2.10 Remove `bootstrap.sh` + `templates/`; README: `chezmoi init --apply matefehervari`
-- [ ] 2.11 Deploy here: back up stock files, move the repo to `~/.local/share/chezmoi`, `chezmoi diff`, then `chezmoi apply`; new shell has no errors and no duplicate PATH entries
+- [x] 2.11 Deployed here (2026-12-25): repo at `~/.local/share/chezmoi`, nvim checkout now standalone, backups in `~/.dotfiles-backup/2026-12-25/`. **`.bashrc`, `.profile`, `.bash/`, `.gitconfig` are held back** in `.chezmoiignore` until phases 3, 5, 6; remove that block as each goes live
 - [ ] 2.12 Work Mac: Brewfile, templates for BSD-tool differences (no `ls --color`/`dircolors`)
 
 ## Phase 3: bashrc rewrite
