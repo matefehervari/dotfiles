@@ -13,8 +13,7 @@
 .config/sioyek
 .screenlayout
 Scripts
-util/xborder
-util/xborder-inactive
+util
 {{- end }}
 
 {{- if .wsl }}
