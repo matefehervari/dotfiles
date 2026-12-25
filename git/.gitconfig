@@ -20,7 +20,6 @@
 
 [core]
 	pager = nvim -R
-	excludesFile = ~/.config/git/.gitignore
 
 [interactive]
   diffFilter = delta --color-only

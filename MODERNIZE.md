@@ -10,7 +10,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 1.1 Fix `.gitmodules`: drop the bogus `nvim/.config/nvim/` entry, set the real branch, strip the trailing space on the fzf URL
 - [x] 1.2 Drop the fzf submodule (install fzf ≥0.48 as a binary instead); delete `fzf/.fzf.bash`
 - [x] 1.3 Delete clutter: `rofi/config.rasi.bk`, `Scripts/testscript.sh`
-- [ ] 1.4 Track the global git ignore (`git/.config/git/ignore`)
+- [x] 1.4 Track the global git ignore (`git/.config/git/ignore`)
 
 ## Phase 2: Restructure for multiple machines
 - [ ] 2.1 Hook for local overrides: shared `.bashrc` sources `~/.bashrc.local`, and `.gitconfig` uses `[include] ~/.gitconfig.local`
@@ -28,7 +28,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [ ] 3.7 History: bigger size, lighter sync
 - [ ] 3.8 tmux auto-attach: make it opt-in (no ssh/editor terminals), put it at the very end, drop the `/tmp` counter race
 - [ ] 3.9 fzf setup: guarded `eval "$(fzf --bash)"`, guarded fzf-git
-- [ ] 3.10 venv auto-activation: search parent dirs (or replace it with direnv)
+- [ ] 3.10 venv auto-activation (uv-only setup): keep a lighter hook that searches parent dirs for `.venv`, or remove it and rely on `uv run`
 - [ ] 3.11 Merge in what only exists on this machine: WSL PATH filter (in the wsl profile), `~/.local/bin`
 - [ ] 3.12 Remove nvm/ghcup/cargo duplication (each sourced once, guarded)
 
@@ -40,7 +40,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [ ] 5.1 Set PATH/XDG before sourcing `.bashrc`; export `XDG_CONFIG_HOME`; guard cargo/opam/ghcup/Toolbox
 
 ## Phase 6: gitconfig
-- [ ] 6.1 Fix `excludesFile` (remove it → the XDG default applies)
+- [x] 6.1 Fix `excludesFile` (remove it → the XDG default applies)
 - [ ] 6.2 Move the credential helper and name to `.gitconfig.local`; add a sample that uses the gh helper
 - [ ] 6.3 Set pager to delta (guarded), `zdiff3`, `Gvdiffsplit`, and modern defaults (`push.autoSetupRemote`, `rerere`, etc.)
 

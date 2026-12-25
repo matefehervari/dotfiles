@@ -1,0 +1,6 @@
+# Claude Code per-user settings
+**/.claude/settings.local.json
+
+# OS junk
+.DS_Store
+Thumbs.db
