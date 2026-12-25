@@ -1,19 +1,13 @@
-# ~/.bashrc: executed by bash(1) for non-login shells.
-# see /usr/share/doc/bash/examples/startup-files (in the package bash-doc)
-# for examples
-
 # If not running interactively, don't do anything
 case $- in
     *i*) ;;
     *) return;;
 esac
 
-HOME="/home/mate"
-
-if [ -f $HOME/.bash/.tmux_completion ]; then
+if [[ -f $HOME/.bash/.tmux_completion.sh ]]; then
     source $HOME/.bash/.tmux_completion.sh
 fi
-if [ -f $HOME/.bash/.custom_completions ]; then
+if [[ -f $HOME/.bash/.custom_completions ]]; then
     source $HOME/.bash/.custom_completions
 fi
 
@@ -50,14 +44,16 @@ shopt -s checkwinsize
 
 # ----- Command line status -----
 
-source $HOME/.bash/ps1.bash
+if [[ -f $HOME/.bash/ps1.bash ]]; then
+    source $HOME/.bash/ps1.bash
+fi
 
 # -------------------
 
 # ----- Aliases -----
 
 # enable color support of ls and also add handy aliases
-if [ -x /usr/bin/dircolors ]; then
+if [[ -x /usr/bin/dircolors ]]; then
     test -r $HOME/.dircolors && eval "$(dircolors -b $HOME/.dircolors)" || eval "$(dircolors -b)"
     alias ls='ls --color=auto'
     alias sus='systemctl suspend'
@@ -119,7 +115,6 @@ PATHS=(
     "/opt/riscv/bin"
     "/home/mate/util/riscv/bin/"
 )
-# export PATH="$PATH:/home/mate/nodejs/bin:/home/mate/Scripts:/usr/lib/jvm/jdk-17/bin:/opt/apache-maven-3.8.6/bin:/opt/weylus:/opt:$HOME/.config/polybar:/opt/bsc-2024.07-ubuntu-22.04/bin"
 export PATH=$(IFS=: ; echo "${PATHS[*]}")
 export JAVA_HOME=/usr/lib/jvm/jdk-17
 export NVIM=$HOME/.config/nvim/lua/endoxide/
