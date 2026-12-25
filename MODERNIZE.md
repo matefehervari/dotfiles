@@ -21,7 +21,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 2.5 Restructure: `.chezmoiroot` = `home/`, rename packages to chezmoi names (`dot_`, `executable_`). Renames only
 - [x] 2.6 `.chezmoi.toml.tmpl`: work out OS/WSL automatically, ask once for machine flags (e.g. x11)
 - [x] 2.7 `.chezmoiignore`: legacy X11 configs only where asked for; skip Linux-only files on the Mac
-- [ ] 2.8 `.chezmoiexternal.toml`: nvim and fzf-git.sh as external git repos (drop both submodules; keep the dirty nvim edits)
+- [x] 2.8 `.chezmoiexternal.toml`: nvim and fzf-git.sh as external git repos (drop both submodules; keep the dirty nvim edits)
 - [ ] 2.9 Packages: mise config (`fzf eza fd bat delta ripgrep uv gh`) + a `run_onchange` script that runs `mise install`; README lists system packages
 - [ ] 2.10 Remove `bootstrap.sh` + `templates/`; README: `chezmoi init --apply matefehervari`
 - [ ] 2.11 Deploy here: back up stock files, move the repo to `~/.local/share/chezmoi`, `chezmoi diff`, then `chezmoi apply`; new shell has no errors and no duplicate PATH entries
@@ -61,5 +61,5 @@ Hyprland, which will get fresh configs, so keep these only as reference.
 - [ ] 7.4 Arch + Hyprland laptop: a pacman package list, Hyprland configs (new work)
 
 ## Phase 9: nvim (later)
-- [ ] 9.1 Reconcile the nvim checkout: local `91c5970` + dirty edits vs the recorded `4c87a1e` (`nvim-0.11-glove80`); review the config for nvim 0.12
+- [ ] 9.1 Bring the local nvim checkout (`91c5970` + 6 uncommitted edits) up to the new `master` (`4c78dee`, glove80 merged; old branches are now tags); `git fetch --prune`; review the config for nvim 0.12
 - [ ] 9.2 Nested submodules in the nvim config (`java-debug`, `vscode-java-test`): keep, or let mason install them

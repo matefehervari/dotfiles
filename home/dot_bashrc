@@ -241,7 +241,7 @@ _fzf_comprun() {
 }
 
 # ---- fzf git ---
-source $HOME/util/fzf-git.sh/fzf-git.sh
+[[ -f $HOME/.local/share/fzf-git/fzf-git.sh ]] && source "$HOME/.local/share/fzf-git/fzf-git.sh"
 
 # ----- Bat (better cat) -----
 

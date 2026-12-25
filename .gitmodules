@@ -1,8 +1,0 @@
-[submodule "nvim/.config/nvim"]
-	path = nvim/.config/nvim
-	url = https://github.com/matefehervari/myNvim
-	branch = nvim-0.11-glove80
-
-[submodule "util/util/fzf-git.sh"]
-	path = util/util/fzf-git.sh
-	url = https://github.com/junegunn/fzf-git.sh.git
