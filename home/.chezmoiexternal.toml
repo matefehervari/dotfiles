@@ -1,16 +1,5 @@
 # Repos and files chezmoi fetches into place, instead of git submodules.
 
-# Neovim config (default branch): a normal git checkout you edit, commit and push from ~/.config/nvim.
-# Cloned on first apply; never pulled automatically (pull yourself, or
-# `chezmoi apply --refresh-externals`), so work in progress is never touched.
-[".config/nvim"]
-    type = "git-repo"
-    url = "https://github.com/matefehervari/myNvim.git"
-    # No --recurse-submodules: the nested java-debug / vscode-java-test repos are
-    # large optional Java extras (MODERNIZE 9.2). Fetch them with
-    # `git -C ~/.config/nvim submodule update --init` if needed.
-    pull.args = ["--ff-only"]
-
 # fzf-git.sh: single script sourced by .bashrc; refreshed weekly.
 [".local/share/fzf-git/fzf-git.sh"]
     type = "file"

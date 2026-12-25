@@ -40,6 +40,7 @@ entries, credential helpers, work-only settings.
 
 ## Externals
 
-- `~/.config/nvim`: a git clone of [myNvim](https://github.com/matefehervari/myNvim).
-  Edit, commit and push from there; chezmoi only clones it if missing.
+- `~/.config/nvim`: a git clone of [myNvim](https://github.com/matefehervari/myNvim),
+  made once by `run_once_after_clone-nvim.sh` if missing. chezmoi never pulls it:
+  edit, commit, pull and push from there yourself.
 - `~/.local/share/fzf-git/fzf-git.sh`: downloaded, refreshed weekly.
