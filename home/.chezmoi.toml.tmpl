@@ -1,0 +1,19 @@
+{{- /* Generated into ~/.config/chezmoi/chezmoi.toml by `chezmoi init`.
+       Prompts are asked once per machine; re-ask with `chezmoi init --prompt`. */ -}}
+
+{{- $wsl := false -}}
+{{- if eq .chezmoi.os "linux" -}}
+{{-   if .chezmoi.kernel.osrelease | lower | contains "microsoft" -}}
+{{-     $wsl = true -}}
+{{-   end -}}
+{{- end -}}
+
+{{- $x11   := promptBoolOnce   . "x11"   "Install legacy i3/X11 desktop configs" false -}}
+{{- $name  := promptStringOnce . "name"  "Git author name" "Mate Fehervari" -}}
+{{- $email := promptStringOnce . "email" "Git author email" "matefehervari24@gmail.com" -}}
+
+[data]
+    wsl   = {{ $wsl }}
+    x11   = {{ $x11 }}
+    name  = {{ $name | quote }}
+    email = {{ $email | quote }}

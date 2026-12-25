@@ -19,7 +19,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 2.3 `bootstrap.sh` for stow. Superseded; removed in 2.10
 - [x] 2.4 Install chezmoi on this machine (`~/.local/bin/chezmoi`, v2.75.0)
 - [x] 2.5 Restructure: `.chezmoiroot` = `home/`, rename packages to chezmoi names (`dot_`, `executable_`). Renames only
-- [ ] 2.6 `.chezmoi.toml.tmpl`: work out OS/WSL automatically, ask once for machine flags (e.g. x11)
+- [x] 2.6 `.chezmoi.toml.tmpl`: work out OS/WSL automatically, ask once for machine flags (e.g. x11)
 - [ ] 2.7 `.chezmoiignore`: legacy X11 configs only where asked for; skip Linux-only files on the Mac
 - [ ] 2.8 `.chezmoiexternal.toml`: nvim and fzf-git.sh as external git repos (drop both submodules; keep the dirty nvim edits)
 - [ ] 2.9 Packages: mise config (`fzf eza fd bat delta ripgrep uv gh`) + a `run_onchange` script that runs `mise install`; README lists system packages
@@ -49,7 +49,7 @@ Each step is shown as a diff and confirmed before it's applied.
 
 ## Phase 6: gitconfig
 - [x] 6.1 Fix `excludesFile` (done in 1.4)
-- [ ] 6.2 Credential helper + identity via chezmoi template (or `.gitconfig.local`)
+- [ ] 6.2 Git identity from chezmoi data (`name`/`email`, kept in the local chezmoi.toml, not the repo). Work Mac: work identity by default, plus `[includeIf "gitdir:~/<personal dir>/"]` pointing at a personal file that overrides name, email and signing key (new prompts: personal dir, signing key). Credential helper per OS
 - [ ] 6.3 Set pager to delta (guarded), `zdiff3`, `Gvdiffsplit`, and modern defaults (`push.autoSetupRemote`, `rerere`, etc.)
 
 ## Phase 7: Legacy laptop configs (low priority; consider vaguely later)
