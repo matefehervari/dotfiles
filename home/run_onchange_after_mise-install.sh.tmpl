@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# chezmoi runs this after applying files, and again whenever the mise config changes:
+# mise config hash: {{ include "dot_config/mise/config.toml" | sha256sum }}
+set -euo pipefail
+
+export PATH="$HOME/.local/bin:$PATH"
+
+if ! command -v mise >/dev/null 2>&1; then
+    echo "Installing mise into ~/.local/bin"
+    curl -fsSL https://mise.run | sh
+fi
+
+# A failure here makes chezmoi retry this script on the next `chezmoi apply`.
+mise install --yes

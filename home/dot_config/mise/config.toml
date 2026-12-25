@@ -1,0 +1,12 @@
+# Per-user CLI tools, installed by `mise install` into ~/.local/share/mise.
+# Same on Linux and macOS; no sudo; upstream binary names (fd, bat, not fdfind/batcat).
+# chezmoi re-runs `mise install` whenever this file changes.
+[tools]
+fzf = "latest"
+eza = "latest"
+fd = "latest"
+bat = "latest"
+delta = "latest"
+ripgrep = "latest"
+uv = "latest"
+gh = "latest"
