@@ -4,11 +4,11 @@ Goal: one repo, reproducible on any machine (X11 laptop, WSL, servers), no dead 
 Each step is shown as a diff and confirmed before it's applied.
 
 ## Phase 0: Baseline
-- [ ] 0.1 Commit or stash the current uncommitted changes (bashrc, .gcloudrc deletion, tmux, nvim pointer)
+- [x] 0.1 Commit or stash the current uncommitted changes (bashrc, .gcloudrc deletion, tmux, nvim pointer)
 
 ## Phase 1: Repo hygiene
-- [ ] 1.1 Fix `.gitmodules`: drop the bogus `nvim/.config/nvim/` entry, set the real branch, strip the trailing space on the fzf URL
-- [ ] 1.2 Drop the fzf submodule (install fzf ≥0.48 as a binary instead); delete `fzf/.fzf.bash`
+- [x] 1.1 Fix `.gitmodules`: drop the bogus `nvim/.config/nvim/` entry, set the real branch, strip the trailing space on the fzf URL
+- [x] 1.2 Drop the fzf submodule (install fzf ≥0.48 as a binary instead); delete `fzf/.fzf.bash`
 - [ ] 1.3 Delete clutter: `rofi/config.rasi.bk`, `Scripts/testscript.sh`
 - [ ] 1.4 Track the global git ignore (`git/.config/git/ignore`)
 
@@ -50,3 +50,6 @@ Each step is shown as a diff and confirmed before it's applied.
 ## Phase 8: Deploy on this machine
 - [ ] 8.1 Back up the stock `~/.bashrc`, `~/.profile`, `~/.gitconfig`; run bootstrap (common + wsl)
 - [ ] 8.2 Open a new shell and check: no errors, PATH has no duplicates, prompt works
+
+## Phase 9: nvim (later)
+- [ ] 9.1 Reconcile the nvim submodule: local checkout `91c5970` + dirty edits vs the recorded `4c87a1e` (`nvim-0.11-glove80`); review the config for nvim 0.12
