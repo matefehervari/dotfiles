@@ -255,6 +255,9 @@ bind -r "\C-k"
 
 bind '"\C-a": reverse-search-history'
 
+# ----- Machine-local overrides (untracked, optional) -----
+[[ -f $HOME/.bashrc.local ]] && source "$HOME/.bashrc.local"
+
 # ---- Attach to or make default tmux sessiond ----- !!KEEP LAST
 source $HOME/.bash/.tmux_init.sh
 

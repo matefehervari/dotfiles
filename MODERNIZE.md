@@ -13,7 +13,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 1.4 Track the global git ignore (`git/.config/git/ignore`)
 
 ## Phase 2: Restructure for multiple machines
-- [ ] 2.1 Hook for local overrides: shared `.bashrc` sources `~/.bashrc.local`, and `.gitconfig` uses `[include] ~/.gitconfig.local`
+- [x] 2.1 Hook for local overrides: shared `.bashrc` sources `~/.bashrc.local`, and `.gitconfig` uses `[include] ~/.gitconfig.local`
 - [ ] 2.2 Group packages into profiles: `common` vs `x11` vs `wsl` (a list in the bootstrap script; no moves needed)
 - [ ] 2.3 `bootstrap.sh`: install packages, init submodules, stow the right profile, back up any clashing files
 - [ ] 2.4 Package manifest (apt list + binaries for eza, fd, bat, delta, fzf, nvim, trash-cli, gh, uv)
