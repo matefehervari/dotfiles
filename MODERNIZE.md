@@ -23,7 +23,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 2.7 `.chezmoiignore`: legacy X11 configs only where asked for; skip Linux-only files on the Mac
 - [x] 2.8 `.chezmoiexternal.toml`: nvim and fzf-git.sh as external git repos (drop both submodules; keep the dirty nvim edits)
 - [x] 2.9 Packages: mise config (`fzf eza fd bat delta ripgrep uv gh`) + a `run_onchange` script that runs `mise install`; README lists system packages
-- [ ] 2.10 Remove `bootstrap.sh` + `templates/`; README: `chezmoi init --apply matefehervari`
+- [x] 2.10 Remove `bootstrap.sh` + `templates/`; README: `chezmoi init --apply matefehervari`
 - [ ] 2.11 Deploy here: back up stock files, move the repo to `~/.local/share/chezmoi`, `chezmoi diff`, then `chezmoi apply`; new shell has no errors and no duplicate PATH entries
 - [ ] 2.12 Work Mac: Brewfile, templates for BSD-tool differences (no `ls --color`/`dircolors`)
 
