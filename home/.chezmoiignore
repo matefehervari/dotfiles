@@ -1,0 +1,23 @@
+# Target paths chezmoi must NOT manage on this machine. Templated per machine;
+# the values come from .chezmoi.toml.tmpl. Repo docs live outside home/, so they need no entry.
+
+{{- if not .x11 }}
+# Legacy i3/X11 laptop setup (MODERNIZE.md phase 7)
+.config/alacritty
+.config/dunst
+.config/fusuma
+.config/i3
+.config/picom.conf
+.config/polybar
+.config/rofi
+.config/sioyek
+.screenlayout
+Scripts
+util/xborder
+util/xborder-inactive
+{{- end }}
+
+{{- if .wsl }}
+# JetBrains IDEs run on the Windows side under WSL, so this file is unused here
+.ideavimrc
+{{- end }}

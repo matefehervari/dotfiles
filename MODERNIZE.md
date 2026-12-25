@@ -20,7 +20,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [x] 2.4 Install chezmoi on this machine (`~/.local/bin/chezmoi`, v2.75.0)
 - [x] 2.5 Restructure: `.chezmoiroot` = `home/`, rename packages to chezmoi names (`dot_`, `executable_`). Renames only
 - [x] 2.6 `.chezmoi.toml.tmpl`: work out OS/WSL automatically, ask once for machine flags (e.g. x11)
-- [ ] 2.7 `.chezmoiignore`: legacy X11 configs only where asked for; skip Linux-only files on the Mac
+- [x] 2.7 `.chezmoiignore`: legacy X11 configs only where asked for; skip Linux-only files on the Mac
 - [ ] 2.8 `.chezmoiexternal.toml`: nvim and fzf-git.sh as external git repos (drop both submodules; keep the dirty nvim edits)
 - [ ] 2.9 Packages: mise config (`fzf eza fd bat delta ripgrep uv gh`) + a `run_onchange` script that runs `mise install`; README lists system packages
 - [ ] 2.10 Remove `bootstrap.sh` + `templates/`; README: `chezmoi init --apply matefehervari`
@@ -37,7 +37,7 @@ Each step is shown as a diff and confirmed before it's applied.
 - [ ] 3.7 History: bigger size, lighter sync
 - [ ] 3.8 fzf setup: guarded `eval "$(fzf --bash)"`, guarded fzf-git
 - [ ] 3.9 venv auto-activation (uv-only setup): lighter hook that searches parent dirs, or drop it for `uv run`
-- [ ] 3.10 WSL PATH filter (only when WSL is detected), `~/.local/bin`, mise activation
+- [ ] 3.10 Per-machine branching in the bashrc through chezmoi templates (`dot_bashrc.tmpl`, `.chezmoi.os` / `.wsl`), so each machine gets a clean file with no runtime checks: WSL PATH filter, macOS/BSD vs GNU tools, `~/.local/bin`, mise activation
 - [ ] 3.11 Remove nvm/ghcup/cargo duplication (each sourced once, guarded)
 
 ## Phase 4: ps1 + completions
