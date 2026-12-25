@@ -1,4 +1,2 @@
 **/__pycache__
 screenlayout/.screenlayout/dualConfig
-# Old nvim submodule checkout (with uncommitted edits); becomes ~/.config/nvim in step 2.11
-/nvim/

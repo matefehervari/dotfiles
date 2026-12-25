@@ -52,6 +52,10 @@ Each step is shown as a diff and confirmed before it's applied.
 - [ ] 6.2 Git identity from chezmoi data (`name`/`email`, kept in the local chezmoi.toml, not the repo). Work Mac: work identity by default, plus `[includeIf "gitdir:~/<personal dir>/"]` pointing at a personal file that overrides name, email and signing key (new prompts: personal dir, signing key). Credential helper per OS
 - [ ] 6.3 Set pager to delta (guarded), `zdiff3`, `Gvdiffsplit`, and modern defaults (`push.autoSetupRemote`, `rerere`, etc.)
 
+## Phase 6b: tmux
+- [ ] 6b.1 `dot_tmux.conf.tmpl`: URL opener per OS (`open` on macOS, `xdg-open` on Linux, `wslview`/`explorer.exe` on WSL); replace `fzf-tmux` with `fzf --tmux`
+- [ ] 6b.2 Work overlay: `tmux-break-to-branch.sh` binding (and similar work-only bits) only on the work Mac, via a `work` flag in `.chezmoi.toml.tmpl`
+
 ## Phase 7: Legacy laptop configs (low priority; consider vaguely later)
 The i3/X11 configs and tmux auto-attach come from the early laptop setup. The future laptop is Arch +
 Hyprland, which will get fresh configs, so keep these only as reference.

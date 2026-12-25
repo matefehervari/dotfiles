@@ -21,3 +21,9 @@ util/xborder-inactive
 # JetBrains IDEs run on the Windows side under WSL, so this file is unused here
 .ideavimrc
 {{- end }}
+
+# TEMPORARY (MODERNIZE 2.11): held back until rewritten as templates (phases 3, 5, 6)
+.bashrc
+.profile
+.bash
+.gitconfig
