@@ -18,5 +18,5 @@ else
   session_name=$default_tmux
 fi
 
-$HOME/Scripts/tmux-wrapper $session_name
+tmux-wrapper "$session_name"
 exit

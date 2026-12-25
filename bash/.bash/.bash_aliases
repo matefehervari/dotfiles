@@ -28,7 +28,7 @@ function toggleterm_tmux_exit {
 
 alias e="toggleterm_tmux_exit"
 alias c="clear"
-alias v="~/Scripts/popup-nvim.sh"
+alias v="popup-nvim.sh"
 alias nh="cd $NVIM"
 alias i3h="cd $I3_HOME"
 alias polyh="cd $POLYBAR_HOME"

@@ -228,7 +228,7 @@ exec_always --no-startup-id $HOME/Scripts/i3/init-tmux-session "5-supos" -c $HOM
 exec_always --no-startup-id $HOME/Scripts/i3/init-tmux-session "6-modules" -c $HOME/uni/part2/modules/
 exec_always --no-startup-id $HOME/Scripts/i3/init-tmux-session "7-diss" -c $HOME/uni/part2/dissertation/
 exec_always --no-startup-id $HOME/Scripts/i3/init-tmux-session "8-toooba" -c $HOME/uni/part2/dissertation/Toooba/
-exec_always --no-startup-id $HOME/Scripts/i3/init-tmux-session "9-aoc" "tmux set-hook client-session-changed 'run-shell ~/Scripts/aoc-session-refresh' && ~/Scripts/aoc-session && bash"
+exec_always --no-startup-id $HOME/Scripts/i3/init-tmux-session "9-aoc" "tmux set-hook client-session-changed 'run-shell ~/.local/bin/aoc-session-refresh' && ~/.local/bin/aoc-session && bash"
 
 # screen autodetect
 exec --no-startup-id $HOME/.screenlayout/displayMulti
